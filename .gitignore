@@ -1,0 +1,12 @@
+node_modules/
+*.log
+openclaw/
+knowledge-base/
+__pycache__/
+*.pyc
+.env
+*.backup
+server.log
+logs/
+temp_archive.py
+.DS_Store

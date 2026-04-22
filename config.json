@@ -1,0 +1,7 @@
+{
+    "download_path": "/home/ubuntu/knowledge-base/raw",
+    "processed_path": "/home/ubuntu/knowledge-base/processed",
+    "github_repo": "git@github.com:yourname/knowledge-base.git",
+    "supported_formats": [".md", ".txt", ".pdf"],
+    "auto_backup": true
+}
